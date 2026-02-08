@@ -23,11 +23,5 @@ I enjoy solving real-world problems, developing responsive web applications, and
 
 ## 🔗 Links
 - 🌐 Portfolio Website: 
-- 💻 GitHub: https://github.com/mohitk082007-art  
+- 💻 E-mail: mohitk082007@gmail.com  
 - 🔗 LinkedIn: https://www.linkedin.com/in/mohit-karthik-02b705387/
-
-## ⚙️ How to Run Locally
-```bash
-git clone https://github.com/mohitk082007-art/your-repo-name.git
-cd your-repo-name
-open index.html
